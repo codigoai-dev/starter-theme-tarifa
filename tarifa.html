@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Tarifa theme — HTML element reference</title>
+  <meta name="description"
+    content="A reference of native HTML elements and optional component variants using the Tarifa theme." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="tarifa.css?v=20261129-tidy" />
+  <link rel="stylesheet" href="preview/preview.css?v=responsive-nav3" />
+</head>
+
+<body>
+  <div class="preview">
+    <header class="preview-page-header" id="banner">
+      <h1>Tarifa</h1>
+      <p> Areference for native HTML elements, with optional classes only for visual variants.</p>
+      <button type="button" data-preview-theme aria-pressed="false">
+        <span data-theme-label>Use dark mode</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section>
+        <h2 class="preview-heading-2">Base</h2>
+
+        <!-- Navbars -->
+        <section class="preview-navigation" id="navigation-bars" aria-labelledby="navigation-title">
+          <h3 class="preview-heading-3" id="navigation-title">Navigation layouts</h3>
+          <p>
+            Compare edge-to-edge, floating, content-width, contrasting, and sidebar navigation together. Components and
+            Examples each have child pages. Their links navigate; hover or keyboard focus reveals the child pages.
+          </p>
+          <nav aria-label="Left sidebar · edge to edge" data-layout="sidebar" data-style="edge" data-width="full"
+            data-tone="normal" data-side="left">
+            <a href="#banner">Brand</a>
+            <ul>
+              <li><a href="#typography">Typography</a></li>
+              <li>
+                <a href="#content-organization" data-nav-toggle aria-expanded="false" aria-controls="nav-1-components">Components<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></a>
+                <ul id="nav-1-components" hidden>
+                  <li><a href="#buttons">Buttons</a></li>
+                  <li><a href="#forms">Forms</a></li>
+                  <li>
+                    <a href="#cards" data-nav-toggle aria-expanded="false" aria-controls="nav-1-examples">Examples<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></a>
+                    <ul id="nav-1-examples" hidden>
+                      <li><a href="#cards">Cards</a></li>
+                      <li><a href="#dialogs">Dialogs</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#table">Tables</a></li>
+            </ul>
+            <a href="#forms" class="btn-link btn-primary">Get started</a>
+          </nav>
+          <nav aria-label="Top navigation · edge to edge" data-layout="top" data-style="edge" data-width="full"
+            data-tone="normal" data-side="left">
+            <a href="#banner">Brand</a>
+            <ul>
+              <li><a href="#typography">Typography</a></li>
+              <li>
+                <a href="#content-organization" data-nav-toggle aria-expanded="false" aria-controls="nav-2-components">Components<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></a>
+                <ul id="nav-2-components" hidden>
+                  <li><a href="#buttons">Buttons</a></li>
+                  <li><a href="#forms">Forms</a></li>
+                  <li>
+                    <a href="#cards" data-nav-toggle aria-expanded="false" aria-controls="nav-2-examples">Examples<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></a>
+                    <ul id="nav-2-examples" hidden>
+                      <li><a href="#cards">Cards</a></li>
+                      <li><a href="#dialogs">Dialogs</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#table">Tables</a></li>
+            </ul>
+            <a href="#forms" class="btn-link btn-primary">Get started</a>
+          </nav>
+          <nav aria-label="Top navigation · floating full width" data-layout="top" data-style="floating" data-width="full" data-tone="normal" data-side="left">
+            <a href="#banner">Brand</a>
+            <ul>
+              <li><a href="#typography">Typography</a></li>
+              <li>
+                <a href="#content-organization" data-nav-toggle aria-expanded="false" aria-controls="nav-3-components">Components<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></a>
+                <ul id="nav-3-components" hidden>
+                  <li><a href="#buttons">Buttons</a></li>
+                  <li><a href="#forms">Forms</a></li>
+                  <li>
+                    <a href="#cards" data-nav-toggle aria-expanded="false" aria-controls="nav-3-examples">Examples<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></a>
+                    <ul id="nav-3-examples" hidden>
+                      <li><a href="#cards">Cards</a></li>
+                      <li><a href="#dialogs">Dialogs</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#table">Tables</a></li>
+            </ul>
+            <a href="#forms" class="btn-link btn-primary">Get started</a>
+          </nav>
+          <nav aria-label="Top navigation · floating content width" data-layout="top" data-style="floating"
+            data-width="content" data-tone="normal" data-side="left">
+            <a href="#banner">Brand</a>
+            <ul>
+              <li><a href="#typography">Typography</a></li>
+              <li>
+                <a href="#content-organization" data-nav-toggle aria-expanded="false" aria-controls="nav-4-components">Components<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></a>
+                <ul id="nav-4-components" hidden>
+                  <li><a href="#buttons">Buttons</a></li>
+                  <li><a href="#forms">Forms</a></li>
+                  <li>
+                    <a href="#cards" data-nav-toggle aria-expanded="false" aria-controls="nav-4-examples">Examples<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></a>
+                    <ul id="nav-4-examples" hidden>
+                      <li><a href="#cards">Cards</a></li>
+                      <li><a href="#dialogs">Dialogs</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#table">Tables</a></li>
+            </ul>
+            <a href="#forms" class="btn-link btn-primary">Get started</a>
+          </nav>
+          <nav aria-label="Top navigation · contrasting surface" data-layout="top" data-style="edge" data-width="full" data-tone="contrast" data-side="left">
+            <a href="#banner">Brand</a>
+            <ul>
+              <li><a href="#typography">Typography</a></li>
+              <li>
+                <a href="#content-organization" data-nav-toggle aria-expanded="false" aria-controls="nav-5-components">Components<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></a>
+                <ul id="nav-5-components" hidden>
+                  <li><a href="#buttons">Buttons</a></li>
+                  <li><a href="#forms">Forms</a></li>
+                  <li>
+                    <a href="#cards" data-nav-toggle aria-expanded="false" aria-controls="nav-5-examples">Examples<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></a>
+                    <ul id="nav-5-examples" hidden>
+                      <li><a href="#cards">Cards</a></li>
+                      <li><a href="#dialogs">Dialogs</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#table">Tables</a></li>
+            </ul>
+            <a href="#forms" class="btn-link btn-primary">Get started</a>
+          </nav>
+          <nav aria-label="Right sidebar · floating" data-layout="sidebar" data-style="floating" data-width="full" data-tone="normal" data-side="right">
+            <a href="#banner">Brand</a>
+            <ul>
+              <li><a href="#typography">Typography</a></li>
+              <li>
+                <a href="#content-organization" data-nav-toggle aria-expanded="false" aria-controls="nav-6-components">Components<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></a>
+                <ul id="nav-6-components" hidden>
+                  <li><a href="#buttons">Buttons</a></li>
+                  <li><a href="#forms">Forms</a></li>
+                  <li>
+                    <a href="#cards" data-nav-toggle aria-expanded="false" aria-controls="nav-6-examples">Examples<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></a>
+                    <ul id="nav-6-examples" hidden>
+                      <li><a href="#cards">Cards</a></li>
+                      <li><a href="#dialogs">Dialogs</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#table">Tables</a></li>
+            </ul>
+            <a href="#forms" class="btn-link btn-primary">Get started</a>
+          </nav>
+        </section>
+
+        <!-- Typography -->
+        <div class="preview-content-section" id="typography">
+          <h3 class="preview-heading-3">Typography</h3>
+
+          <div class="preview-grid preview-grid-3">
+            <div class="preview-content">
+              <h4 class="preview-heading-4">Headings</h4>
+
+              <h1>Heading 1</h1>
+              <h2>Heading 2</h2>
+              <h3>Heading 3</h3>
+              <h4>Heading 4</h4>
+              <h5>Heading 5</h5>
+              <h6>Heading 6</h6>
+
+              <p class="lede">An introductory paragraph gives readers a useful starting point.</p>
+            </div>
+            <div class="preview-content preview-flex-col">
+              <h4 class="preview-heading-4">Example body text</h4>
+
+              <p>Clear interfaces help people <a href="#forms">take the next step</a> with confidence. Use familiar elements, useful labels, and a consistent visual language so the content stays easy to understand.</p>
+              <p><small>This line of text is meant to be treated as fine print.</small></p>
+              <p>The following is <strong>rendered as bold text</strong>.</p>
+              <p>The following is <em>rendered as italicized text</em>.</p>
+              <p>An abbreviation of the word attribute is <abbr title="attribute">attr</abbr>.</p>
+            </div>
+            <div class="preview-content preview-flex-col">
+              <h4 class="preview-heading-4">Emphasis classes</h4>
+
+              <p class="text-primary">.text-primary</p>
+              <p class="text-primary-emphasis">.text-primary-emphasis</p>
+              <p class="text-secondary">.text-secondary</p>
+              <p class="text-secondary-emphasis">.text-secondary-emphasis</p>
+              <p class="text-success">.text-success</p>
+              <p class="text-success-emphasis">.text-success-emphasis</p>
+              <p class="text-danger">.text-danger</p>
+              <p class="text-danger-emphasis">.text-danger-emphasis</p>
+              <p class="text-warning">.text-warning</p>
+              <p class="text-warning-emphasis">.text-warning-emphasis</p>
+              <p class="text-info">.text-info</p>
+              <p class="text-info-emphasis">.text-info-emphasis</p>
+              <p class="text-body">.text-body</p>
+              <p class="text-body">.text-body-emphasis</p>
+              <p class="text-body-secondary">.text-body-secondary</p>
+              <p class="text-body-tertiary">.text-body-tertiary</p>
+            </div>
+          </div>
+
+          <!-- Blockquotes -->
+          <div class="preview-grid preview-grid-3">
+            <h3 class="preview-heading-3">Blockquotes</h3>
+
+            <div class="preview-grid preview-grid-3">
+              <div class="preview-content">
+                <figure>
+                  <blockquote class="blockquote">
+                    <p>Build a useful foundation, then refine the details with care.</p>
+                  </blockquote>
+                  <figcaption>
+                    Sample author, <cite title="Design notes">Design notes</cite>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <div class="preview-content">
+                <figure class="text-center">
+                  <blockquote>
+                    <p>Build a useful foundation, then refine the details with care.</p>
+                  </blockquote>
+                  <figcaption>
+                    Sample author, <cite title="Design notes">Design notes</cite>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <div class="preview-content">
+                <figure class="text-end">
+                  <blockquote>
+                    <p>Build a useful foundation, then refine the details with care.</p>
+                  </blockquote>
+                  <figcaption>
+                    Sample author, <cite title="Design notes">Design notes</cite>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="preview-content-section" id="buttons">
+          <h3 class="preview-heading-3">Buttons</h3>
+
+          <div class="preview-grid preview-grid-4">
+            <div class="preview-content">
+              <h4 class="preview-heading-4">Tarifa Buttons</h4>
+
+              <button class="btn-primary">Primary</button>
+              <button class="btn-secondary">Secondary</button>
+              <button class="btn-success">Success</button>
+              <button class="btn-info">Info</button>
+              <button class="btn-warning">Warning</button>
+              <button class="btn-danger">Danger</button>
+            </div>
+
+            <div class="preview-content">
+              <h4 class="preview-heading-4">Disabled Buttons</h4>
+
+              <button class="btn-primary" disabled>Primary</button>
+              <button class="btn-secondary" disabled>Secondary</button>
+              <button class="btn-success" disabled>Success</button>
+              <button class="btn-info" disabled>Info</button>
+              <button class="btn-warning" disabled>Warning</button>
+              <button class="btn-danger" disabled>Danger</button>
+            </div>
+
+            <div class="preview-content">
+              <h4 class="preview-heading-4">Outline Buttons</h4>
+
+              <button class="btn-outline-primary">Primary</button>
+              <button class="btn-outline-secondary">Secondary</button>
+              <button class="btn-outline-success">Success</button>
+              <button class="btn-outline-info">Info</button>
+              <button class="btn-outline-warning">Warning</button>
+              <button class="btn-outline-danger">Danger</button>
+            </div>
+
+            <div class="preview-content">
+              <h4 class="preview-heading-4">Button Sizes</h4>
+
+              <button class="btn-primary btn-sm">Small button</button>
+              <button class="btn-primary">Tarifa button</button>
+              <button class="btn-primary btn-lg">Large button</button>
+              <button class="btn-primary btn-block">Block button</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <div class="preview-content-section" id="table">
+          <h3 class="preview-heading-3">Table</h3>
+
+          <table>
+            <caption>Hover over a themed row to preview its color. The default row stays unchanged.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Type</th>
+                <th scope="col">Example resource</th>
+                <th scope="col">Status</th>
+                <th scope="col">Theme token</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Tarifa</th>
+                <td>Component reference</td>
+                <td>Ready to use</td>
+                <td>No hover color</td>
+              </tr>
+              <tr class="table-hover-primary">
+                <th scope="row">Hover - Primary</th>
+                <td>Getting started guide</td>
+                <td>Recommended</td>
+                <td>Primary</td>
+              </tr>
+              <tr class="table-hover-secondary">
+                <th scope="row">Hover - Secondary</th>
+                <td>Release archive</td>
+                <td>Reference</td>
+                <td>Secondary</td>
+              </tr>
+              <tr class="table-hover-success">
+                <th scope="row">Hover - Success</th>
+                <td>Accessibility checklist</td>
+                <td>Complete</td>
+                <td>Success</td>
+              </tr>
+              <tr class="table-hover-danger">
+                <th scope="row">Hover - Danger</th>
+                <td>Validation report</td>
+                <td>Needs correction</td>
+                <td>Danger</td>
+              </tr>
+              <tr class="table-hover-warning">
+                <th scope="row">Hover - Warning</th>
+                <td>Migration notes</td>
+                <td>Review required</td>
+                <td>Warning</td>
+              </tr>
+              <tr class="table-hover-info">
+                <th scope="row">Hover - Info</th>
+                <td>Integration guide</td>
+                <td>Useful context</td>
+                <td>Info</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Forms -->
+        <div class="preview-content-section" id="forms">
+          <h3 class="preview-heading-3">Forms</h3>
+
+          <form action="#forms" data-preview-form>
+            <p>Use fictional information. This sample validates locally and sends nothing.</p>
+            <!-- Hidden Input -->
+            <input type="hidden" name="form_token" value="abc123xyz" />
+
+            <!-- 1. Text & Contact Inputs -->
+            <fieldset>
+              <legend>Contact Information</legend>
+
+              <div>
+                <label for="full-name">Full Name (Required)</label>
+                <input type="text" id="full-name" name="full_name" placeholder="Jane Doe" autocomplete="name" required />
+              </div>
+
+              <div>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" required />
+              </div>
+
+              <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" minlength="8" autocomplete="new-password" required />
+              </div>
+
+              <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" autocomplete="tel" />
+              </div>
+
+              <div>
+                <label for="website">Website URL</label>
+                <input type="url" id="website" name="website" placeholder="https://example.com" autocomplete="url" />
+              </div>
+
+              <div>
+                <label for="search-query">Search</label>
+                <input type="search" id="search-query" name="search_query" placeholder="Search keywords..." />
+              </div>
+            </fieldset>
+
+
+            <!-- 3. Numbers, Ranges & Visual Pickers -->
+            <fieldset>
+              <legend>Numbers, Ranges, & Preferences</legend>
+
+              <div>
+                <label for="quantity">Quantity (1–100)</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="100" step="1" value="5" />
+              </div>
+
+              <div>
+                <label for="satisfaction">Satisfaction Level (0–10)</label>
+                <input type="range" id="satisfaction" name="satisfaction" min="0" max="10" step="1" value="8" />
+              </div>
+
+              <div>
+                <label for="theme-color">Accent Color</label>
+                <input type="color" id="theme-color" name="theme_color" value="#0d6efd" />
+              </div>
+            </fieldset>
+
+            <!-- 4. Date & Time Inputs -->
+            <fieldset>
+              <legend>Date & Time Selection</legend>
+
+              <div>
+                <label for="start-date">Date</label>
+                <input type="date" id="start-date" name="start_date" />
+              </div>
+
+              <div>
+                <label for="appointment">Date & Time (Local)</label>
+                <input type="datetime-local" id="appointment" name="appointment" />
+              </div>
+
+              <div>
+                <label for="preferred-time">Time</label>
+                <input type="time" id="preferred-time" name="preferred_time" />
+              </div>
+
+              <div>
+                <label for="billing-month">Month</label>
+                <input type="month" id="billing-month" name="billing_month" />
+              </div>
+
+              <div>
+                <label for="target-week">Week</label>
+                <input type="week" id="target-week" name="target_week" />
+              </div>
+            </fieldset>
+
+            <!-- 5. Selection Controls (Select, Datalist, Radios, Checkboxes) -->
+            <fieldset>
+              <legend>Options & Choices</legend>
+
+              <div>
+                <label for="country">Country (Single Select with Optgroups)</label>
+                <select id="country" name="country">
+                  <option value="">-- Choose a country --</option>
+                  <optgroup label="Europe">
+                    <option value="es">Spain</option>
+                    <option value="de">Germany</option>
+                    <option value="fr">France</option>
+                  </optgroup>
+                  <optgroup label="North America">
+                    <option value="us">United States</option>
+                    <option value="ca">Canada</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div>
+                <label for="skills">Skills (Multi-Select)</label>
+                <select id="skills" name="skills[]" multiple size="4">
+                  <option value="html">HTML5</option>
+                  <option value="css">CSS3</option>
+                  <option value="js">JavaScript</option>
+                  <option value="a11y">Accessibility</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="browser-choice">Favorite Browser (Input with Datalist)</label>
+                <input list="browsers" id="browser-choice" name="browser_choice" placeholder="Type or select..." />
+                <datalist id="browsers">
+                  <option value="Firefox"></option>
+                  <option value="Chrome"></option>
+                  <option value="Safari"></option>
+                  <option value="Edge"></option>
+                </datalist>
+              </div>
+
+              <fieldset>
+                <legend>Preferred Contact Method (Radio Group)</legend>
+                <div>
+                  <input type="radio" id="contact-email" name="contact_method" value="email" checked />
+                  <label for="contact-email">Email</label>
+                </div>
+                <div>
+                  <input type="radio" id="contact-phone" name="contact_method" value="phone" />
+                  <label for="contact-phone">Phone</label>
+                </div>
+                <div>
+                  <input type="radio" id="contact-sms" name="contact_method" value="sms" disabled />
+                  <label for="contact-sms">SMS (Unavailable)</label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Subscriptions & Agreements (Checkboxes)</legend>
+                <div>
+                  <input type="checkbox" id="newsletter" name="newsletter" value="yes" checked />
+                  <label for="newsletter">Subscribe to newsletter</label>
+                </div>
+                <div>
+                  <input type="checkbox" id="terms" name="terms" value="accepted" required />
+                  <label for="terms">I agree to the terms and conditions</label>
+                </div>
+                <div>
+                  <input type="checkbox" id="beta-optin" name="beta_optin" value="yes" disabled />
+                  <label for="beta-optin">Join closed beta (Disabled)</label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Switches</legend>
+                <div>
+                  <input type="checkbox" role="switch" id="switch-notifications" name="notifications" />
+                  <label for="switch-notifications">Enable notifications</label>
+                </div>
+                <div>
+                  <input type="checkbox" role="switch" id="switch-updates" name="updates" checked />
+                  <label for="switch-updates">Receive product updates</label>
+                </div>
+                <div>
+                  <input type="checkbox" role="switch" id="switch-disabled" disabled />
+                  <label for="switch-disabled">Unavailable option</label>
+                </div>
+                <div>
+                  <input type="checkbox" role="switch" id="switch-disabled-on" checked disabled />
+                  <label for="switch-disabled-on">Enabled, unavailable option</label>
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <!-- 6. Multiline Text, File Upload & Output -->
+            <fieldset>
+              <legend>Attachments & Additional Notes</legend>
+
+              <div>
+                <label for="bio">Biography / Comments</label>
+                <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Write a short description..."></textarea>
+              </div>
+
+              <div>
+                <label for="documents">Upload Files</label>
+                <input type="file" id="documents" name="documents[]" accept=".pdf,.png,.jpg" multiple />
+              </div>
+
+              <div>
+                <label for="progress-meter">Profile Completion</label>
+                <progress id="progress-meter" value="75" max="100">
+                  75%
+                </progress>
+              </div>
+            </fieldset>
+
+            <!-- 2. Field States (Readonly & Disabled) -->
+            <fieldset>
+              <legend>Account Metadata (Readonly & Disabled States)</legend>
+
+              <div>
+                <label for="account-id">Account ID (Readonly — submitted with form)</label>
+                <input type="text" id="account-id" name="account_id" value="USR-2026-00481" readonly />
+              </div>
+
+              <div>
+                <label for="system-role">Assigned Role (Disabled — excluded from submission)</label>
+                <input type="text" id="system-role" name="system_role" value="Standard Member" disabled />
+              </div>
+
+              <div>
+                <label for="legacy-tier">Legacy Plan (Disabled Select)</label>
+                <select id="legacy-tier" name="legacy_tier" disabled>
+                  <option value="free" selected>Free Tier</option>
+                  <option value="pro">Pro Tier</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <!-- 7. Form Action Buttons -->
+            <div>
+              <button type="submit" class="btn-primary" data-preview-submit disabled>
+                Validate sample
+              </button>
+              <button type="reset" class="btn-secondary">Reset Form</button>
+              <button type="button" class="btn-primary" disabled>Disabled Form Button</button>
+            </div>
+            <p id="form-feedback" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="preview-heading-2">Custom Classes</h2>
+
+        <!-- Content Organization -->
+        <div class="preview-content-section" id="content-organization">
+          <h3 class="preview-heading-3">Content Organization</h3>
+
+          <div class="preview-grid preview-grid-2">
+            <div>
+              <h4 class="preview-heading-4">Tabs</h4>
+
+              <div data-tabs>
+                <div role="tablist" aria-label="Resource details">
+                  <button type="button" id="tab-overview" role="tab" aria-selected="true" aria-controls="panel-overview">Overview</button>
+                  <button type="button" id="tab-details" role="tab" aria-selected="false" aria-controls="panel-details" tabindex="-1">Details</button>
+                  <button type="button" id="tab-updates" role="tab" aria-selected="false" aria-controls="panel-updates" tabindex="-1">Updates</button>
+                </div>
+                <section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview">
+                  <p>A reusable starting point for your next interface.</p>
+                </section>
+                <section role="tabpanel" id="panel-details" aria-labelledby="tab-details" hidden>
+                  <p>Native elements inherit the theme without extra styling classes.</p>
+                </section>
+                <section role="tabpanel" id="panel-updates" aria-labelledby="tab-updates" hidden>
+                  <p>Review each change in both light and dark modes.</p>
+                </section>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="preview-heading-4">Accordion</h4>
+
+              <div class="accordion" data-accordion role="group" aria-label="Project guide">
+                <details>
+                  <summary>Explore the page layout<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+                  <div class="accordion-body">
+                    <h5>A flexible starting point</h5>
+                    <p>An accordion panel can hold more than a paragraph. Use the elements that best describe your content.</p>
+                    <figure>
+                      <img src="preview/accordion-example.svg" width="640" height="240" alt="Page layout with a sidebar, header, and two content panels" loading="lazy" />
+                      <figcaption>A sample layout combining navigation and content.</figcaption>
+                    </figure>
+                    <ul>
+                      <li>Use headings to organize longer explanations.</li>
+                      <li>Add images, lists, links, or other relevant content.</li>
+                    </ul>
+                    <a href="#navigation-bars">Explore navigation examples</a>
+                  </div>
+                </details>
+                <details>
+                  <summary>Prepare your content<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+                  <div class="accordion-body">
+                    <h5>Before you publish</h5>
+                    <ol>
+                      <li>Write descriptive headings and link text.</li>
+                      <li>Give meaningful images useful alternative text.</li>
+                      <li>Test the page with a keyboard and on a small screen.</li>
+                    </ol>
+                    <p>Keep important information easy to find, even when you use collapsible panels.</p>
+                  </div>
+                </details>
+                <details>
+                  <summary>Choose a visual style<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+                  <div class="accordion-body">
+                    <p>Use the theme variables to customize your page while keeping its components consistent.</p>
+                    <a href="#buttons">Review button variants</a>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+
+
+
+          <div class="preview-grid preview-grid-3">
+            <div>
+              <h4 class="preview-heading-4">Breadcrumbs</h4>
+
+              <nav aria-label="Breadcrumb">
+                <ol>
+                  <li><a href="#banner">Home</a></li>
+                  <li><a href="#content-organization">Components</a></li>
+                  <li aria-current="page">Tarifa</li>
+                </ol>
+              </nav>
+            </div>
+            <div>
+              <h4 class="preview-heading-4">Pagination</h4>
+
+              <nav aria-label="Pagination">
+                <ol>
+                  <li><a href="tarifa.html?page=1#content-organization" aria-label="Go to previous page">Previous</a></li>
+                  <li><a href="tarifa.html?page=1#content-organization">1</a></li>
+                  <li><a href="tarifa.html?page=2#content-organization" aria-current="page">2</a></li>
+                  <li><a href="tarifa.html?page=3#content-organization">3</a></li>
+                  <li><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h.01M12 12h.01M19 12h.01" /></svg></span></li>
+                  <li><a href="tarifa.html?page=10#content-organization">10</a></li>
+                  <li><a href="tarifa.html?page=3#content-organization" aria-label="Go to next page">Next</a></li>
+                </ol>
+
+                <ol class="pagination-grouped">
+                  <li><a href="tarifa.html?page=1#content-organization" aria-label="Go to previous page">Previous</a></li>
+                  <li><a href="tarifa.html?page=1#content-organization">1</a></li>
+                  <li><a href="tarifa.html?page=2#content-organization" aria-current="page">2</a></li>
+                  <li><a href="tarifa.html?page=3#content-organization">3</a></li>
+                  <li><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h.01M12 12h.01M19 12h.01" /></svg></span></li>
+                  <li><a href="tarifa.html?page=10#content-organization">10</a></li>
+                  <li><a href="tarifa.html?page=3#content-organization" aria-label="Go to next page">Next</a></li>
+                </ol>
+              </nav>
+            </div>
+            <!-- FAQ uses a named section and the same disclosure component. -->
+            <section id="faq-example" aria-labelledby="faq-title">
+              <h4 class="preview-heading-4" id="faq-title">Frequently asked questions</h4>
+              <div class="accordion" data-accordion role="group" aria-labelledby="faq-title">
+                <details>
+                  <summary>What is included in the theme?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+                  <div class="accordion-body">
+                    <p>The theme includes a stylesheet, component JavaScript, and HTML reference examples to help you build your pages.</p>
+                  </div>
+                </details>
+                <details>
+                  <summary>Do I need a framework?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+                  <div class="accordion-body">
+                    <p>No. The components use HTML, CSS, and JavaScript. Your project can integrate them with a framework if needed.</p>
+                  </div>
+                </details>
+                <details>
+                  <summary>Can I customize the theme?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+                  <div class="accordion-body">
+                    <p>Yes. You can use and customize the theme for free. Start with its CSS variables and preserve the required markup for interactive components.</p>
+                    <ul>
+                      <li>Keep labels and accessibility attributes meaningful.</li>
+                      <li>Review both light and dark modes after making changes.</li>
+                    </ul>
+                  </div>
+                </details>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- Indicators -->
+        <div class="preview-content-section" id="indicators">
+          <h3 class="preview-heading-3">Indicators</h3>
+
+          <div>
+            <h4 class="preview-heading-4">Alerts</h4>
+
+            <div class="preview-grid-col-4">
+              <div class="alert alert-dismissible alert-primary" role="status">
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+                <p><strong>Something.</strong> Your something changes are ready.</p>
+              </div>
+              <div class="alert alert-dismissible alert-secondary" role="status">
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+                <p><strong>Something.</strong> Your something changes are ready.</p>
+              </div>
+              <div class="alert alert-dismissible alert-success" role="status">
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+                <p><strong>Saved.</strong> Your sample changes are ready.</p>
+              </div>
+              <div class="alert alert-dismissible alert-info" role="status">
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+                <p><strong>Good to know.</strong> This page is a local demonstration.</p>
+              </div>
+              <div class="alert alert-dismissible alert-warning" role="status">
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+                <p><strong>Review needed.</strong> Check your content before publishing.</p>
+              </div>
+              <div class="alert alert-dismissible alert-danger" role="status">
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+                <p><strong>Something needs attention.</strong> This is a sample error, not a live failure.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h4 class="preview-heading-4">Badges</h4>
+
+            <span class="badge bg-primary">Primary</span>
+            <span class="badge bg-secondary">Secondary</span>
+            <span class="badge bg-success">Success</span>
+            <span class="badge bg-info">Info</span>
+            <span class="badge bg-warning">Warning</span>
+            <span class="badge bg-danger">Danger</span>
+
+            <br />
+
+            <span class="badge bg-primary rounded-pill">Primary pill</span>
+            <span class="badge bg-secondary rounded-pill">Secondary pill</span>
+            <span class="badge bg-success rounded-pill">Success pill</span>
+            <span class="badge bg-info rounded-pill">Info pill</span>
+            <span class="badge bg-warning rounded-pill">Warning pill</span>
+            <span class="badge bg-danger rounded-pill">Danger pill</span>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="preview-content-section" id="cards">
+          <h3 class="preview-heading-3">Cards</h3>
+
+          <div class="preview-grid-col-4">
+            <article class="card">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="preview-grid-col-4">
+            <article class="card text-white bg-primary">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+
+            <article class="card text-white bg-secondary">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+
+            <article class="card text-white bg-success">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+
+            <article class="card text-white bg-info">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+
+            <article class="card text-white bg-warning">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+
+            <article class="card text-white bg-danger">
+              <header class="card-header">Header</header>
+              <div class="card-body">
+                <h4 class="card-title">A useful starting point</h4>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="preview-grid-col-4">
+            <article class="card border-primary">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+
+            <article class="card border-secondary">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+
+            <article class="card border-success">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+
+            <article class="card border-danger">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+
+            <article class="card border-warning">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+
+            <article class="card border-info">
+              <div class="card-body">
+                <h4 class="card-title">Keep the next step clear</h4>
+                <h5 class="card-subtitle mb-2 text-muted">A small collection of ideas</h5>
+                <p class="card-text">A focused resource helps visitors understand what is available and choose a useful next step.</p>
+                <a href="#typography" class="card-link">Explore typography</a>
+                <a href="#forms" class="card-link">Explore forms</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Dialogs -->
+        <div class="preview-content-section" id="dialogs">
+          <h3 class="preview-heading-3">Dialogs</h3>
+
+          <div class="preview-grid-col-2">
+            <div>
+              <h4 class="preview-heading-4">Modals</h4>
+              <dialog id="preview-modal" class="modal" aria-labelledby="modal-title" aria-describedby="modal-desc">
+                <div class="modal-container">
+                  <header class="modal-header">
+                    <h2 id="modal-title">Review this example</h2>
+                    <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg>
+                    </button>
+                  </header>
+
+                  <div class="modal-body">
+                    <p id="modal-desc">This dialog demonstrates native focus management and a modal backdrop. Nothing is published.</p>
+                  </div>
+
+                  <footer class="modal-footer">
+                    <button type="button" class="btn-primary" data-close-modal>Close</button>
+                  </footer>
+                </div>
+              </dialog>
+
+              <button type="button" class="btn-primary" data-open-modal="preview-modal">
+                Open Modal
+              </button>
+            </div>
+
+            <div class="preview-flex-col">
+              <div>
+                <h4 class="preview-heading-4">Popovers</h4>
+
+                <button type="button" class="btn-primary" popovertarget="popover-left">Left</button>
+                <aside id="popover-left" popover>
+                  <h5>Left popover</h5>
+                  <p>Extra context for this sample control.</p>
+                </aside>
+
+                <button type="button" class="btn-primary" popovertarget="popover-top">Top</button>
+                <aside id="popover-top" popover>
+                  <h5>Top popover</h5>
+                  <p>Extra context for this sample control.</p>
+                </aside>
+
+                <button type="button" class="btn-primary" popovertarget="popover-bottom">Bottom</button>
+                <aside id="popover-bottom" popover>
+                  <h5>Bottom popover</h5>
+                  <p>Extra context for this sample control.</p>
+                </aside>
+
+                <button type="button" class="btn-primary" popovertarget="popover-right">Right</button>
+                <aside id="popover-right" popover>
+                  <h5>Right popover</h5>
+                  <p>Extra context for this sample control.</p>
+                </aside>
+              </div>
+
+              <div>
+                <h4 class="preview-heading-4">Tooltips</h4>
+
+                <button type="button" class="btn-primary" title="Additional help for the left example">Left</button>
+                <button type="button" class="btn-primary" title="Additional help for the top example">Top</button>
+                <button type="button" class="btn-primary" title="Additional help for the bottom example">Bottom</button>
+                <button type="button" class="btn-primary" title="Additional help for the right example">Right</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer" class="preview-release">
+      <p>© 2026 Aileen Suarez · CodigoAi · Tarifa starter theme · MIT license.</p>
+      <p>Version <span>0.1.0</span> · Last updated <time datetime="2026-12-02T23:56:28Z">2026-12-02 23:56:28 UTC</time></p>
+      <nav aria-label="Theme resources">
+        <a href="https://github.com/codigoai-dev/starter-theme-tarifa" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        <a href="https://codigoai.dev/library/themes/tarifa" target="_blank" rel="noopener noreferrer">View on CodigoAi ↗</a>
+      </nav>
+      <p>This download is a snapshot. Visit the repository for the latest version and commit history.</p>
+    </footer>
+  </div>
+  <script src="tarifa.js?v=responsive-nav2"></script>
+  <script src="preview/preview.js"></script>
+</body>
+
+</html>
