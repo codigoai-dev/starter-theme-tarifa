@@ -3534,16 +3534,6 @@ mark {
   scrollbar-width: thin;
   scrollbar-color: var(--ca-scroll-thumb) var(--ca-scroll-track);
 }
-::-webkit-scrollbar { width: 8px; height: 8px; }
-::-webkit-scrollbar-track { background: var(--ca-scroll-track); }
-::-webkit-scrollbar-thumb {
-  background: var(--ca-scroll-thumb);
-  border: 2px solid var(--ca-scroll-track);
-  border-radius: 50rem;
-}
-::-webkit-scrollbar-thumb:hover { background: var(--ca-scroll-thumb-hover); }
-::-webkit-scrollbar-corner { background: var(--ca-scroll-track); }
-
 /* Colored cards: readable text */
 /* Each background gets a matching text color, even when the card also has .text-white */
 :root,
