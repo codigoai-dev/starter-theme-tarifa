@@ -3464,7 +3464,6 @@ nav[aria-label="Pagination"] {
 [data-tabs] [role="tablist"] {
   flex-wrap: nowrap;
   overflow-x: auto;
-  scrollbar-width: thin;
 }
 [data-tabs] [role="tab"] {
   flex: none;
@@ -3482,7 +3481,6 @@ nav[aria-label="Pagination"] > ol {
   gap: clamp(0.15rem, 1.4cqi, 0.5rem);
   overflow-x: auto;
   padding: 0.4rem 0.3rem;
-  scrollbar-width: thin;
 }
 nav[aria-label="Pagination"] li {
   flex: none;
@@ -3520,7 +3518,7 @@ mark {
   box-decoration-break: clone;
 }
 
-/* Scrollbar: a wave-colored pill on a sand track */
+/* Native scrolling follows the theme palette and browser/OS visibility settings. */
 :root,
 [data-theme="light"] {
   --ca-scroll-track: #f6ebde;
@@ -3532,39 +3530,106 @@ mark {
   --ca-scroll-thumb: #569695;
   --ca-scroll-thumb-hover: #db9f7d;
 }
-@supports selector(::-webkit-scrollbar) {
-  [data-tabs] [role="tablist"],
-  nav[aria-label="Pagination"] > ol {
-    scrollbar-width: auto;
-  }
-  ::-webkit-scrollbar {
-    width: 14px;
-    height: 8px;
-  }
-  ::-webkit-scrollbar-track {
-    background: var(--ca-scroll-track);
-  }
-  ::-webkit-scrollbar-thumb {
-    background: var(--ca-scroll-thumb);
-    border: 3px solid var(--ca-scroll-track);
-    border-radius: 50rem;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: var(--ca-scroll-thumb-hover);
-  }
-  [data-tabs] ::-webkit-scrollbar-thumb,
-  nav[aria-label="Pagination"] ::-webkit-scrollbar-thumb {
-    border-width: 2px;
-  }
-  [data-tabs] ::-webkit-scrollbar-track,
-  nav[aria-label="Pagination"] ::-webkit-scrollbar-track {
-    background: transparent;
-    margin-inline: 1rem;
-  }
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ca-scroll-thumb) var(--ca-scroll-track);
 }
-/* Browsers without ::-webkit-scrollbar, such as Firefox */
-@supports not selector(::-webkit-scrollbar) {
-  * {
-    scrollbar-color: var(--ca-scroll-thumb) var(--ca-scroll-track);
-  }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--ca-scroll-track); }
+::-webkit-scrollbar-thumb {
+  background: var(--ca-scroll-thumb);
+  border: 2px solid var(--ca-scroll-track);
+  border-radius: 50rem;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--ca-scroll-thumb-hover); }
+::-webkit-scrollbar-corner { background: var(--ca-scroll-track); }
+
+/* Colored cards: readable text */
+/* Each background gets a matching text color, even when the card also has .text-white */
+:root,
+[data-theme="light"] {
+  --ca-on-primary: #173f42;
+  --ca-on-secondary: #173f42;
+  --ca-on-success: #173f42;
+  --ca-on-info: #173f42;
+  --ca-on-warning: #173f42;
+  --ca-on-danger: #173f42;
+}
+[data-theme="dark"] {
+  --ca-on-primary: #15171c;
+  --ca-on-secondary: #15171c;
+  --ca-on-success: #15171c;
+  --ca-on-info: #15171c;
+  --ca-on-warning: #15171c;
+  --ca-on-danger: #15171c;
+}
+.card.bg-primary,
+.card .bg-primary {
+  --ca-card-text: var(--ca-on-primary);
+}
+.card.bg-primary,
+.card.bg-primary.text-white,
+.card .bg-primary,
+.card .bg-primary.text-white {
+  color: var(--ca-card-text) !important;
+}
+.card.bg-secondary,
+.card .bg-secondary {
+  --ca-card-text: var(--ca-on-secondary);
+}
+.card.bg-secondary,
+.card.bg-secondary.text-white,
+.card .bg-secondary,
+.card .bg-secondary.text-white {
+  color: var(--ca-card-text) !important;
+}
+.card.bg-success,
+.card .bg-success {
+  --ca-card-text: var(--ca-on-success);
+}
+.card.bg-success,
+.card.bg-success.text-white,
+.card .bg-success,
+.card .bg-success.text-white {
+  color: var(--ca-card-text) !important;
+}
+.card.bg-info,
+.card .bg-info {
+  --ca-card-text: var(--ca-on-info);
+}
+.card.bg-info,
+.card.bg-info.text-white,
+.card .bg-info,
+.card .bg-info.text-white {
+  color: var(--ca-card-text) !important;
+}
+.card.bg-warning,
+.card .bg-warning {
+  --ca-card-text: var(--ca-on-warning);
+}
+.card.bg-warning,
+.card.bg-warning.text-white,
+.card .bg-warning,
+.card .bg-warning.text-white {
+  color: var(--ca-card-text) !important;
+}
+.card.bg-danger,
+.card .bg-danger {
+  --ca-card-text: var(--ca-on-danger);
+}
+.card.bg-danger,
+.card.bg-danger.text-white,
+.card .bg-danger,
+.card .bg-danger.text-white {
+  color: var(--ca-card-text) !important;
+}
+/* Headings, links and quieter text follow the card's text color */
+.card:is(.bg-primary, .bg-secondary, .bg-success, .bg-info, .bg-warning, .bg-danger) :is(h1, h2, h3, h4, h5, h6, p, a, small, .text-white, .text-muted, .text-body-secondary),
+.card :is(.bg-primary, .bg-secondary, .bg-success, .bg-info, .bg-warning, .bg-danger) :is(h1, h2, h3, h4, h5, h6, p, a, small, .text-white, .text-muted, .text-body-secondary) {
+  color: var(--ca-card-text) !important;
+}
+/* The header has its own pale or dim background, so it keeps the normal text color */
+.card > .card-header:not(:is(.bg-primary, .bg-secondary, .bg-success, .bg-info, .bg-warning, .bg-danger)),
+.card > .card-header:not(:is(.bg-primary, .bg-secondary, .bg-success, .bg-info, .bg-warning, .bg-danger)) :is(h1, h2, h3, h4, h5, h6, p, a, small, span) {
+  color: var(--ca-body-color) !important;
 }
