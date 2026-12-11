@@ -1,8 +1,10 @@
-# Tarifa starter theme
+# Tarifa — Free Beach-style CSS theme & UI kit
 
-Sea-glass colors, warm sand surfaces and flowing script headings.
+A free beach-style CSS theme & UI kit in HTML, CSS and JavaScript. Sea-glass colors, warm sand surfaces and flowing script headings. Light and dark modes are included.
 
-A lightweight HTML, CSS, and JavaScript theme by CodigoAi.
+[Free beach-style CSS theme & UI kit: live preview and components](https://codigoai.dev/library/themes/tarifa).
+
+Related: [Coffee theme](https://github.com/codigoai-dev/starter-theme-coffee) · [Cotton Candy theme](https://github.com/codigoai-dev/starter-theme-cotton-candy) · [Glass theme](https://github.com/codigoai-dev/starter-theme-glass) · [All website themes](https://codigoai.dev/library/themes).
 
 ## Installation
 
